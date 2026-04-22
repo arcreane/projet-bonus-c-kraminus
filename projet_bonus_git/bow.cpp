@@ -16,5 +16,9 @@ void Bow::Attack() {
 }
 
 void Bow::BullsEye() {
-    std::cout << "[" << _name << " hits a bull's eye! ("<< _arrows << " arrows left)" << std::endl;
+    std::cout << "[" << _name << "] hits a bull's eye! (" << _arrows << " arrows left)" << std::endl;
+}
+
+void Bow::Reload(int arrows) {
+     _arrows += arrows;
 }
