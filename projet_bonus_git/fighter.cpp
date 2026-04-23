@@ -59,8 +59,6 @@ void Fighter::DisplayStatus() const {
 //TakeDamage(int) : réduit les PV(minimum 0)
 void Fighter::TakeDamage(int damage) {
     _hitPoints -= damage;
-    if (_hitPoints < 0)
-        _hitPoints = 0;
 }
 
 //GetHitPoints() : retourne les points de vie actuels
