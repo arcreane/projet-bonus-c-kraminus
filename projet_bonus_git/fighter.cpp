@@ -72,6 +72,10 @@ bool Fighter::IsAlive() const {
     return _hitPoints > 0;
 }
 
+bool Fighter::IsOperational() const {
+    return IsAlive();
+}
+
 //Compteur du nombre total d'instances de Fighter en mémoire, accessible sans instance
 int Fighter::GetCount() {
     return _count;

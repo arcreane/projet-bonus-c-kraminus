@@ -36,6 +36,7 @@ public:
     void TakeDamage(int damage);
     int GetHitPoints() const;
     bool IsAlive() const;
+    bool IsOperational() const;
 
     static int GetCount();
 };
